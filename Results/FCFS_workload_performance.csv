@@ -1,0 +1,3 @@
+workload_type,Completed_Requests,Average_Response_Time,P95_Response_Time,Average_Queue_Wait,Average_Service_Time
+code_completion,130,16.834,33.9255,15.8556,0.9783
+conversation,134,19.1142,33.4084,17.9908,1.1234

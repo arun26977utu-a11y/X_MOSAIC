@@ -1,0 +1,15 @@
+{
+    "Framework": "X-MOSAIC",
+    "Research_Title": "An Explainable Workload-Aware Multi-Objective Scheduling and Adaptive Admission Control Framework for Large Language Model Inference Services",
+    "Total_Valid_Dataset_Requests": 44107694,
+    "Modeling_Sample_Size": 250000,
+    "Simulation_Requests": 15000,
+    "GPU_Workers": 8,
+    "Prefill_Tokens_Per_Second": 3000,
+    "Decode_Tokens_Per_Second": 100,
+    "SLO_Seconds": 30.0,
+    "Prediction_MAE": 84.94066253698985,
+    "Prediction_RMSE": 156.3655512393656,
+    "Prediction_R2": 0.003488598099011808,
+    "Prediction_MAPE": 272.4465367226691
+}

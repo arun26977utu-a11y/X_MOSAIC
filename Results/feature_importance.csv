@@ -1,0 +1,14 @@
+Feature,Importance
+workload_code,0.96029466
+log_input_tokens,0.0070210723
+input_tokens,0.0059277
+mean_input_5m,0.005156345
+log_mean_input_5m,0.004280185
+log_interarrival,0.0026022552
+interarrival_sec,0.0024483348
+log_arrivals_60s,0.002380793
+day_cos,0.0020728551
+arrivals_60s,0.0020492226
+hour_cos,0.0020203209
+hour_sin,0.0019469504
+day_sin,0.0017992831

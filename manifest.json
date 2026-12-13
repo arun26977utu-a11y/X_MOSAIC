@@ -1,0 +1,217 @@
+{
+    "package": "X-MOSAIC Complete Research Results",
+    "export_date": "2026-12-11T09:18:23.566453",
+    "total_files": 42,
+    "files": [
+        {
+            "file": "X_MOSAIC_Consolidated_Results.xlsx",
+            "size_bytes": 2085159,
+            "size_MB": 1.989
+        },
+        {
+            "file": "X_MOSAIC_Research_Summary.txt",
+            "size_bytes": 790,
+            "size_MB": 0.001
+        },
+        {
+            "file": "README.txt",
+            "size_bytes": 1562,
+            "size_MB": 0.001
+        },
+        {
+            "file": "Results/dataset_summary.csv",
+            "size_bytes": 381,
+            "size_MB": 0.0
+        },
+        {
+            "file": "Results/eda_descriptive_statistics.csv",
+            "size_bytes": 1387,
+            "size_MB": 0.001
+        },
+        {
+            "file": "Results/prediction_performance.csv",
+            "size_bytes": 105,
+            "size_MB": 0.0
+        },
+        {
+            "file": "Results/feature_importance.csv",
+            "size_bytes": 354,
+            "size_MB": 0.0
+        },
+        {
+            "file": "Results/xmosaic_performance_comparison.csv",
+            "size_bytes": 1036,
+            "size_MB": 0.001
+        },
+        {
+            "file": "Results/FCFS_workload_performance.csv",
+            "size_bytes": 211,
+            "size_MB": 0.0
+        },
+        {
+            "file": "Results/SJF_workload_performance.csv",
+            "size_bytes": 212,
+            "size_MB": 0.0
+        },
+        {
+            "file": "Results/X-MOSAIC_workload_performance.csv",
+            "size_bytes": 212,
+            "size_MB": 0.0
+        },
+        {
+            "file": "Results/FCFS_No_Admission_workload_performance.csv",
+            "size_bytes": 226,
+            "size_MB": 0.0
+        },
+        {
+            "file": "Results/admission_control_sensitivity.csv",
+            "size_bytes": 1232,
+            "size_MB": 0.001
+        },
+        {
+            "file": "Results/xmosaic_ablation_results.csv",
+            "size_bytes": 1098,
+            "size_MB": 0.001
+        },
+        {
+            "file": "Results/FCFS_completed_requests.csv",
+            "size_bytes": 33135,
+            "size_MB": 0.032
+        },
+        {
+            "file": "Results/FCFS_rejected_requests.csv",
+            "size_bytes": 777651,
+            "size_MB": 0.742
+        },
+        {
+            "file": "Results/SJF_completed_requests.csv",
+            "size_bytes": 33118,
+            "size_MB": 0.032
+        },
+        {
+            "file": "Results/SJF_rejected_requests.csv",
+            "size_bytes": 777651,
+            "size_MB": 0.742
+        },
+        {
+            "file": "Results/X-MOSAIC_completed_requests.csv",
+            "size_bytes": 33144,
+            "size_MB": 0.032
+        },
+        {
+            "file": "Results/X-MOSAIC_rejected_requests.csv",
+            "size_bytes": 777651,
+            "size_MB": 0.742
+        },
+        {
+            "file": "Results/FCFS_No_Admission_completed_requests.csv",
+            "size_bytes": 1917548,
+            "size_MB": 1.829
+        },
+        {
+            "file": "Results/FCFS_No_Admission_rejected_requests.csv",
+            "size_bytes": 1,
+            "size_MB": 0.0
+        },
+        {
+            "file": "Results/xmosaic_experiment_summary.json",
+            "size_bytes": 605,
+            "size_MB": 0.001
+        },
+        {
+            "file": "Results/plots/token_distributions.png",
+            "size_bytes": 295395,
+            "size_MB": 0.282
+        },
+        {
+            "file": "Results/plots/arrival_patterns.png",
+            "size_bytes": 594249,
+            "size_MB": 0.567
+        },
+        {
+            "file": "Results/plots/correlation_matrix.png",
+            "size_bytes": 199895,
+            "size_MB": 0.191
+        },
+        {
+            "file": "Results/plots/input_output_relationship.png",
+            "size_bytes": 2722336,
+            "size_MB": 2.596
+        },
+        {
+            "file": "Results/plots/prediction_accuracy.png",
+            "size_bytes": 1759897,
+            "size_MB": 1.678
+        },
+        {
+            "file": "Results/plots/shap_summary.png",
+            "size_bytes": 381673,
+            "size_MB": 0.364
+        },
+        {
+            "file": "Results/plots/average_response_time.png",
+            "size_bytes": 134751,
+            "size_MB": 0.129
+        },
+        {
+            "file": "Results/plots/p95_response_time.png",
+            "size_bytes": 122478,
+            "size_MB": 0.117
+        },
+        {
+            "file": "Results/plots/average_queue_wait.png",
+            "size_bytes": 132943,
+            "size_MB": 0.127
+        },
+        {
+            "file": "Results/plots/throughput_requests_per_second.png",
+            "size_bytes": 129668,
+            "size_MB": 0.124
+        },
+        {
+            "file": "Results/plots/sla_violations_percent.png",
+            "size_bytes": 122832,
+            "size_MB": 0.117
+        },
+        {
+            "file": "Results/plots/simulated_gpu_utilization_percent.png",
+            "size_bytes": 131007,
+            "size_MB": 0.125
+        },
+        {
+            "file": "Results/plots/jain_fairness_index.png",
+            "size_bytes": 117956,
+            "size_MB": 0.112
+        },
+        {
+            "file": "Results/plots/admission_control_sensitivity.png",
+            "size_bytes": 184773,
+            "size_MB": 0.176
+        },
+        {
+            "file": "Processed_Datasets/xmosaic_database.duckdb",
+            "size_bytes": 548417536,
+            "size_MB": 523.012
+        },
+        {
+            "file": "Processed_Datasets/xmosaic_engineered_trace.parquet",
+            "size_bytes": 1007695469,
+            "size_MB": 961.013
+        },
+        {
+            "file": "Processed_Datasets/xmosaic_modeling_dataset.parquet",
+            "size_bytes": 12482793,
+            "size_MB": 11.905
+        },
+        {
+            "file": "Processed_Datasets/xmosaic_simulation_workload.parquet",
+            "size_bytes": 1272442,
+            "size_MB": 1.213
+        },
+        {
+            "file": "Trained_Models/xmosaic_output_token_predictor.pkl",
+            "size_bytes": 5267207,
+            "size_MB": 5.023
+        }
+    ]
+}

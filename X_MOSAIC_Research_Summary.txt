@@ -1,0 +1,20 @@
+===========================================================================
+X-MOSAIC RESEARCH EXPERIMENT SUMMARY
+===========================================================================
+
+Framework: X-MOSAIC
+Research Title: An Explainable Workload-Aware Multi-Objective Scheduling and Adaptive Admission Control Framework for Large Language Model Inference Services
+Total Valid Dataset Requests: 44107694
+Modeling Sample Size: 250000
+Simulation Requests: 15000
+GPU Workers: 8
+Prefill Tokens Per Second: 3000
+Decode Tokens Per Second: 100
+SLO Seconds: 30.0
+Prediction MAE: 84.94066253698985
+Prediction RMSE: 156.3655512393656
+Prediction R2: 0.003488598099011808
+Prediction MAPE: 272.4465367226691
+
+===========================================================================
+END OF SUMMARY
